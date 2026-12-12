@@ -1,7 +1,7 @@
 {
-  "kod": 4,
-  "wersja": "0.3.1",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-4.apk",
-  "rozmiar": 23086560,
-  "opis": "Wersja próbna 0.3.1: sprawdzenie samoaktualizacji (bez zmian w działaniu aplikacji)."
+  "kod": 5,
+  "wersja": "0.4.0",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-5.apk",
+  "rozmiar": 29608222,
+  "opis": "0.4.0: Laboratorium bramek (powiadomienie, widżet Zakupy, edytor notatek)"
 }
