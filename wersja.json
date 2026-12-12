@@ -1,7 +1,7 @@
 {
-  "kod": 3,
-  "wersja": "0.3.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-3.apk",
-  "rozmiar": 23086564,
-  "opis": "Aktualizator w aplikacji: pasek Nowa wersja z przyciskiem Zaktualizuj."
+  "kod": 4,
+  "wersja": "0.3.1",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-4.apk",
+  "rozmiar": 23086560,
+  "opis": "Wersja próbna 0.3.1: sprawdzenie samoaktualizacji (bez zmian w działaniu aplikacji)."
 }
