@@ -1,7 +1,7 @@
 {
-  "kod": 6,
-  "wersja": "0.5.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-6.apk",
-  "rozmiar": 29867598,
-  "opis": "Próba Health P0: odczyt żywienia z Health Connect (Laboratorium); wymaga Androida 8+"
+  "kod": 7,
+  "wersja": "0.6.0",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-7.apk",
+  "rozmiar": 31057374,
+  "opis": "Wrzutka z telefonu: dodawanie spraw, zakupów i notatek, dyktowanie i udostępnianie tekstu"
 }
