@@ -1,7 +1,7 @@
 {
-  "kod": 5,
-  "wersja": "0.4.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-5.apk",
-  "rozmiar": 29608222,
-  "opis": "0.4.0: Laboratorium bramek (powiadomienie, widżet Zakupy, edytor notatek)"
+  "kod": 6,
+  "wersja": "0.5.0",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-6.apk",
+  "rozmiar": 29867598,
+  "opis": "Próba Health P0: odczyt żywienia z Health Connect (Laboratorium); wymaga Androida 8+"
 }
