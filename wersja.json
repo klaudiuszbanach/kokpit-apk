@@ -1,7 +1,7 @@
 {
-  "kod": 7,
-  "wersja": "0.6.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-7.apk",
-  "rozmiar": 31057374,
-  "opis": "Wrzutka z telefonu: dodawanie spraw, zakupów i notatek, dyktowanie i udostępnianie tekstu"
+  "kod": 8,
+  "wersja": "0.6.1",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-8.apk",
+  "rozmiar": 31057858,
+  "opis": "0.6.1: poprawka udostępniania tekstu do wrzutki"
 }
