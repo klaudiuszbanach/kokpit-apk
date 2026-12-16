@@ -1,7 +1,7 @@
 {
-  "kod": 9,
-  "wersja": "0.7.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-9.apk",
-  "rozmiar": 31060202,
-  "opis": "0.7.0: wybór celu po udostępnieniu, kapsuły dla akcji"
+  "kod": 10,
+  "wersja": "0.8.0",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-10.apk",
+  "rozmiar": 31108034,
+  "opis": "0.8.0: ekran Dziś (karta Teraz, lista, dolny pasek Dziś/Zakupy/Notatki)"
 }
