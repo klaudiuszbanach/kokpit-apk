@@ -1,7 +1,7 @@
 {
-  "kod": 10,
-  "wersja": "0.8.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-10.apk",
-  "rozmiar": 31108034,
-  "opis": "0.8.0: ekran Dziś (karta Teraz, lista, dolny pasek Dziś/Zakupy/Notatki)"
+  "kod": 11,
+  "wersja": "0.9.0",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-11.apk",
+  "rozmiar": 31138791,
+  "opis": "0.9.0: widżety na ekranie głównym (Dziś, Dziś lista, Notatka, Zakupy)"
 }
