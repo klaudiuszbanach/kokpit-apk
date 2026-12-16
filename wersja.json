@@ -1,7 +1,7 @@
 {
-  "kod": 12,
-  "wersja": "0.10.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-12.apk",
-  "rozmiar": 31173279,
-  "opis": "0.10.0: ekran Notatki (pogrubienie, listy, pola do odhaczenia, linki; siatka i lista)"
+  "kod": 13,
+  "wersja": "0.10.1",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-13.apk",
+  "rozmiar": 31173555,
+  "opis": "0.10.1: Notatki - równe kafelki, ucięty tekst na kartach"
 }
