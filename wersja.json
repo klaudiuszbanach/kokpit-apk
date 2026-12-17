@@ -1,7 +1,7 @@
 {
-  "kod": 13,
-  "wersja": "0.10.1",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-13.apk",
-  "rozmiar": 31173555,
-  "opis": "0.10.1: Notatki - równe kafelki, ucięty tekst na kartach"
+  "kod": 15,
+  "wersja": "0.11.1",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-15.apk",
+  "rozmiar": 31363899,
+  "opis": "0.11.1: próba kalendarza Outlooka (Laboratorium) i powiadomienia push (karta w Laboratorium)"
 }
