@@ -1,7 +1,7 @@
 {
-  "kod": 15,
-  "wersja": "0.11.1",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-15.apk",
-  "rozmiar": 31363899,
-  "opis": "0.11.1: próba kalendarza Outlooka (Laboratorium) i powiadomienia push (karta w Laboratorium)"
+  "kod": 16,
+  "wersja": "0.11.2",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-16.apk",
+  "rozmiar": 31364191,
+  "opis": "0.11.2: poprawka - koniec pętli zapisu tokenu powiadomień, która zawieszała aplikację po wejściu do Laboratorium"
 }
