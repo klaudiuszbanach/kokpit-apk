@@ -1,7 +1,7 @@
 {
-  "kod": 16,
-  "wersja": "0.11.2",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-16.apk",
-  "rozmiar": 31364191,
-  "opis": "0.11.2: poprawka - koniec pętli zapisu tokenu powiadomień, która zawieszała aplikację po wejściu do Laboratorium"
+  "kod": 17,
+  "wersja": "0.11.3",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-17.apk",
+  "rozmiar": 31364651,
+  "opis": "0.11.3: widoczne kółka wyboru w Dziś, numer wersji na wierzchu Laboratorium"
 }
