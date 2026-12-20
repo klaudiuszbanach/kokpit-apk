@@ -1,7 +1,7 @@
 {
-  "kod": 17,
-  "wersja": "0.11.3",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-17.apk",
-  "rozmiar": 31364651,
-  "opis": "0.11.3: widoczne kółka wyboru w Dziś, numer wersji na wierzchu Laboratorium"
+  "kod": 19,
+  "wersja": "0.13.0",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-19.apk",
+  "rozmiar": 31708056,
+  "opis": "0.13.0: skórki aplikacji (Dziś i dolny pasek w 7 skórkach, wybór w Laboratorium), równe kapsuły i przyciski, sygnał Inbox; próba liczby na ikonie i dźwięku końca sesji (0.12.0)"
 }
