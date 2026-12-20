@@ -1,7 +1,7 @@
 {
-  "kod": 21,
-  "wersja": "0.14.0",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-21.apk",
-  "rozmiar": 32266253,
-  "opis": "Nowy wygląd Dieter Rams na wszystkich ekranach, plan dnia i tydzień, karta poranka, Zaplanuj jutro, sesja skupienia, edycja i termin sprawy, Przegląd tygodnia, Czas pracy, Statystyki, Pisarze, powiadomienia głośne i ciche, piąty klawisz Forma (w budowie)."
+  "kod": 22,
+  "wersja": "0.14.1",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-22.apk",
+  "rozmiar": 32510269,
+  "opis": "Cofanie gestem wraca zamiast zamykać aplikację, arkusz Kiedy jak w makiecie, przesuwanie palcem dnia i tygodnia, Tydzień bez pustego pasa, jedno menu Więcej, dźwięk powiadomień, uporządkowane Laboratorium."
 }
