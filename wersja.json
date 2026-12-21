@@ -1,7 +1,7 @@
 {
-  "kod": 25,
-  "wersja": "0.14.4",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-25.apk",
-  "rozmiar": 32541253,
-  "opis": "0.14.4 - Inbox jak w kokpicie, dymek nad listą, Zamknięte jako klawisz, Pisarze z podpowiedzią"
+  "kod": 26,
+  "wersja": "0.14.5",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-26.apk",
+  "rozmiar": 32544157,
+  "opis": "0.14.5: diody stanu na klawiszu ⋯ (dane, ślad pracy, pisarze) i na górze menu Więcej"
 }
