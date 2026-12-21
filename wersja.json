@@ -1,7 +1,7 @@
 {
-  "kod": 26,
-  "wersja": "0.14.5",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-26.apk",
-  "rozmiar": 32544157,
-  "opis": "0.14.5: diody stanu na klawiszu ⋯ (dane, ślad pracy, pisarze) i na górze menu Więcej"
+  "kod": 27,
+  "wersja": "0.14.6",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-27.apk",
+  "rozmiar": 32536565,
+  "opis": "0.14.6: wybór Claude lub ChatGPT w ustawieniu Zapytaj AI"
 }
