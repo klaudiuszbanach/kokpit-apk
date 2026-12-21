@@ -1,7 +1,7 @@
 {
-  "kod": 23,
-  "wersja": "0.14.2",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-23.apk",
-  "rozmiar": 32512929,
-  "opis": "Skórka Dieter Rams jak w makiecie: zaokrąglony, wpuszczony wyświetlacz z wyblakłymi napisami, wciśnięty wybrany filtr, przyciski i kratki z cieniami z makiety."
+  "kod": 24,
+  "wersja": "0.14.3",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-24.apk",
+  "rozmiar": 32519305,
+  "opis": "0.14.3 - poprawki po odbiorze: Zamknięte, dymek obłożenia, kup z kontekstu, komunikat błędu"
 }
