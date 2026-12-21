@@ -1,7 +1,7 @@
 {
-  "kod": 24,
-  "wersja": "0.14.3",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-24.apk",
-  "rozmiar": 32519305,
-  "opis": "0.14.3 - poprawki po odbiorze: Zamknięte, dymek obłożenia, kup z kontekstu, komunikat błędu"
+  "kod": 25,
+  "wersja": "0.14.4",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-25.apk",
+  "rozmiar": 32541253,
+  "opis": "0.14.4 - Inbox jak w kokpicie, dymek nad listą, Zamknięte jako klawisz, Pisarze z podpowiedzią"
 }
