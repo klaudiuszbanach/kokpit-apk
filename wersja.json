@@ -1,7 +1,7 @@
 {
-  "kod": 29,
-  "wersja": "0.14.8",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-29.apk",
-  "rozmiar": 32567549,
-  "opis": "0.14.8: drobne uchwyty kolejności na Dziś - małe kropki przy brzegu wiersza, więcej miejsca na tytuł"
+  "kod": 30,
+  "wersja": "0.14.9",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-30.apk",
+  "rozmiar": 32578861,
+  "opis": "0.14.9: osobne powiadomienia i odliczanie sesji, sześć dodatkowych skórek oraz poprawione Cofnij w Tygodniu."
 }
