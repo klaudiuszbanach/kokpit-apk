@@ -1,7 +1,7 @@
 {
-  "kod": 28,
-  "wersja": "0.14.7",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-28.apk",
-  "rozmiar": 32566961,
-  "opis": "0.14.7: gest wiersza na Dziś (w prawo zamyka z Cofnij, w lewo odkłada), ręczna kolejność Na dziś (uchwyt albo przytrzymanie), mniej odczytów listy i jedna trasa dzis"
+  "kod": 29,
+  "wersja": "0.14.8",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-29.apk",
+  "rozmiar": 32567549,
+  "opis": "0.14.8: drobne uchwyty kolejności na Dziś - małe kropki przy brzegu wiersza, więcej miejsca na tytuł"
 }
