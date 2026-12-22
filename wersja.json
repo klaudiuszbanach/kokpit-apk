@@ -1,7 +1,7 @@
 {
-  "kod": 30,
-  "wersja": "0.14.9",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-30.apk",
-  "rozmiar": 32578861,
-  "opis": "0.14.9: osobne powiadomienia i odliczanie sesji, sześć dodatkowych skórek oraz poprawione Cofnij w Tygodniu."
+  "kod": 31,
+  "wersja": "0.14.10",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-31.apk",
+  "rozmiar": 32594809,
+  "opis": "0.14.10: sprawy na kilka dni - rozłóż na sesje w Terminie, ptaszek odhacza sesję."
 }
