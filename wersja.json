@@ -1,7 +1,7 @@
 {
-  "kod": 31,
-  "wersja": "0.14.10",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-31.apk",
-  "rozmiar": 32594809,
-  "opis": "0.14.10: sprawy na kilka dni - rozłóż na sesje w Terminie, ptaszek odhacza sesję."
+  "kod": 32,
+  "wersja": "0.14.11",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-32.apk",
+  "rozmiar": 32754309,
+  "opis": "0.14.11: Obsydian z nowymi przyciskami, gestami i czcionką Manrope. Przycisk dodawania ma ten sam rozmiar w Dziś, Planie, Zakupach i Notatkach."
 }
