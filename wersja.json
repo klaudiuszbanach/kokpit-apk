@@ -1,7 +1,7 @@
 {
-  "kod": 37,
-  "wersja": "0.14.16",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-37.apk",
-  "rozmiar": 32841245,
-  "opis": "Płynne zakładki: ekran nie przeładowuje się przy przełączaniu (#697)"
+  "kod": 38,
+  "wersja": "0.14.17",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-38.apk",
+  "rozmiar": 33130633,
+  "opis": "Nowa skórka Material 3 (Ustawienia > Wygląd)."
 }
