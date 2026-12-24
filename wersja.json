@@ -1,7 +1,7 @@
 {
-  "kod": 33,
-  "wersja": "0.14.12",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-33.apk",
-  "rozmiar": 32814333,
-  "opis": "0.14.12: Szkło dymne w Wyglądzie (jasne i ciemne), nowa ikona Kokpitu, ten sam przycisk plus na czterech ekranach, nieucięty blask."
+  "kod": 34,
+  "wersja": "0.14.13",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-34.apk",
+  "rozmiar": 32818461,
+  "opis": "Szkło dymne na wszystkich ekranach: planowanie dnia, Zamknięte, edycja sprawy, menu Więcej. Poprawione kafle filtrów i Dziś."
 }
