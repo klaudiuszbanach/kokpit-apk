@@ -1,7 +1,7 @@
 {
-  "kod": 34,
-  "wersja": "0.14.13",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-34.apk",
-  "rozmiar": 32818461,
-  "opis": "Szkło dymne na wszystkich ekranach: planowanie dnia, Zamknięte, edycja sprawy, menu Więcej. Poprawione kafle filtrów i Dziś."
+  "kod": 35,
+  "wersja": "0.14.14",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-35.apk",
+  "rozmiar": 32825001,
+  "opis": "Kroki sprawy w Edytuj sprawę (#664)"
 }
