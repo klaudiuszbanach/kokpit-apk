@@ -1,7 +1,7 @@
 {
-  "kod": 41,
-  "wersja": "0.14.20",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-41.apk",
-  "rozmiar": 33500589,
-  "opis": "Skórka Pip-Boy: zielony terminal, jasny i ciemny (#548). Ustawienia, Wygląd, Pip-Boy."
+  "kod": 42,
+  "wersja": "0.14.21",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-42.apk",
+  "rozmiar": 33513061,
+  "opis": "Animacje w skórkach Dieter Rams, Anodowany metal, 16-bit i Pip-Boy (#548, #525, #547)"
 }
