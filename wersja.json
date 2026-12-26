@@ -1,7 +1,7 @@
 {
-  "kod": 46,
-  "wersja": "0.14.25",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-46.apk",
-  "rozmiar": 33740043,
-  "opis": "SMS-y dla Czujki: w Laboratorium można włączyć przekazywanie nowych SMS-ów (domyślnie wyłączone). Logowania i płatności zostają w telefonie."
+  "kod": 47,
+  "wersja": "0.14.26",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-47.apk",
+  "rozmiar": 33776775,
+  "opis": "W Laboratorium przy próbach z wynikiem jest przycisk \"Zapisz wynik\": plik tekstowy możesz zapisać na Dysku Google."
 }
