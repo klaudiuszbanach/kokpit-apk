@@ -1,7 +1,7 @@
 {
-  "kod": 44,
-  "wersja": "0.14.23",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-44.apk",
-  "rozmiar": 33728023,
-  "opis": "Laboratorium: próba HybridCharge z konta Zepp (logowanie na stronie Zepp, tylko odczyt)."
+  "kod": 45,
+  "wersja": "0.14.24",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-45.apk",
+  "rozmiar": 33733071,
+  "opis": "Laboratorium: próba HybridCharge bierze token ze strony Zepp po zalogowaniu."
 }
