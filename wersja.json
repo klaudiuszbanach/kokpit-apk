@@ -1,7 +1,7 @@
 {
-  "kod": 47,
-  "wersja": "0.14.26",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-47.apk",
-  "rozmiar": 33776775,
-  "opis": "W Laboratorium przy próbach z wynikiem jest przycisk \"Zapisz wynik\": plik tekstowy możesz zapisać na Dysku Google."
+  "kod": 48,
+  "wersja": "0.14.27",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-48.apk",
+  "rozmiar": 33778671,
+  "opis": "Tytuły zakładek stoją w tym samym miejscu we wszystkich skórkach. W 16-bit zmiana zakładki idzie klatkami, a podskakuje sama ikona. „Nie teraz” przy podpowiedzi zakupów pamięta się po restarcie."
 }
