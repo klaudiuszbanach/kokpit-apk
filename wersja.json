@@ -1,7 +1,7 @@
 {
-  "kod": 48,
-  "wersja": "0.14.27",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-48.apk",
-  "rozmiar": 33778671,
-  "opis": "Tytuły zakładek stoją w tym samym miejscu we wszystkich skórkach. W 16-bit zmiana zakładki idzie klatkami, a podskakuje sama ikona. „Nie teraz” przy podpowiedzi zakupów pamięta się po restarcie."
+  "kod": 49,
+  "wersja": "0.14.28",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-49.apk",
+  "rozmiar": 33778915,
+  "opis": "SMS dla Czujki: nowe SMS-y trafiają do bazy kokpitu na 14 dni, już nie do Notion."
 }
