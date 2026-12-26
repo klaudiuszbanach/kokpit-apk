@@ -1,7 +1,7 @@
 {
-  "kod": 43,
-  "wersja": "0.14.22",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-43.apk",
-  "rozmiar": 33531745,
-  "opis": "Laboratorium: próba Zegarek z Health Connect (treningi, sen, tętno). Tylko odczyt, nic nie jest wysyłane."
+  "kod": 44,
+  "wersja": "0.14.23",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-44.apk",
+  "rozmiar": 33728023,
+  "opis": "Laboratorium: próba HybridCharge z konta Zepp (logowanie na stronie Zepp, tylko odczyt)."
 }
