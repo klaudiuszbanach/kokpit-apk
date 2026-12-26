@@ -1,7 +1,7 @@
 {
-  "kod": 42,
-  "wersja": "0.14.21",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-42.apk",
-  "rozmiar": 33513061,
-  "opis": "Animacje w skórkach Dieter Rams, Anodowany metal, 16-bit i Pip-Boy (#548, #525, #547)"
+  "kod": 43,
+  "wersja": "0.14.22",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-43.apk",
+  "rozmiar": 33531745,
+  "opis": "Laboratorium: próba Zegarek z Health Connect (treningi, sen, tętno). Tylko odczyt, nic nie jest wysyłane."
 }
