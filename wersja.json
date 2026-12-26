@@ -1,7 +1,7 @@
 {
-  "kod": 45,
-  "wersja": "0.14.24",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-45.apk",
-  "rozmiar": 33733071,
-  "opis": "Laboratorium: próba HybridCharge bierze token ze strony Zepp po zalogowaniu."
+  "kod": 46,
+  "wersja": "0.14.25",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-46.apk",
+  "rozmiar": 33740043,
+  "opis": "SMS-y dla Czujki: w Laboratorium można włączyć przekazywanie nowych SMS-ów (domyślnie wyłączone). Logowania i płatności zostają w telefonie."
 }
