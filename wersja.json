@@ -1,7 +1,7 @@
 {
-  "kod": 49,
-  "wersja": "0.14.28",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-49.apk",
-  "rozmiar": 33778915,
-  "opis": "SMS dla Czujki: nowe SMS-y trafiają do bazy kokpitu na 14 dni, już nie do Notion."
+  "kod": 50,
+  "wersja": "0.14.29",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-50.apk",
+  "rozmiar": 33790059,
+  "opis": "Termin oddania osobno od dnia pracy: po „Moje” kokpit pyta, czy data to termin oddania. Zmiana zakładki zamyka ekrany z menu „Więcej”."
 }
