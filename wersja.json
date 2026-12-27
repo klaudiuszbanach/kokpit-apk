@@ -1,7 +1,7 @@
 {
-  "kod": 51,
-  "wersja": "0.14.30",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-51.apk",
-  "rozmiar": 88445678,
-  "opis": "0.14.30: próba HybridCharge w Laboratorium bez ponownego logowania i z ostatnim pomiarem (#737)"
+  "kod": 52,
+  "wersja": "0.14.31",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-52.apk",
+  "rozmiar": 33794619,
+  "opis": "0.14.31: nowe Ustawienia, „pilne” zamiast „musi”, data słowem na listach (#751, #754, #756)"
 }
