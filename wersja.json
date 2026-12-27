@@ -1,7 +1,7 @@
 {
-  "kod": 55,
-  "wersja": "0.14.34",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-55.apk",
-  "rozmiar": 33892896,
-  "opis": "Forma: porządek na ekranie, HybridCharge z godziną ostatniego pomiaru, bez wiersza „O tej porze zwykle”. Laboratorium bez starych prób."
+  "kod": 56,
+  "wersja": "0.14.35",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-56.apk",
+  "rozmiar": 33911324,
+  "opis": "Forma: spacery liczone sumą dnia, odrzucone treningi znikają z planu, HybridCharge i starsza historia pomiarów same trafiają do bazy."
 }
