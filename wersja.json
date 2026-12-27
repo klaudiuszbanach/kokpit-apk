@@ -1,7 +1,7 @@
 {
-  "kod": 52,
-  "wersja": "0.14.31",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-52.apk",
-  "rozmiar": 33794619,
-  "opis": "0.14.31: nowe Ustawienia, „pilne” zamiast „musi”, data słowem na listach (#751, #754, #756)"
+  "kod": 53,
+  "wersja": "0.14.32",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-53.apk",
+  "rozmiar": 33871219,
+  "opis": "0.14.32: Forma - pierwszy ekran (#758)"
 }
