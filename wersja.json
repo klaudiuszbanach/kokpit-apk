@@ -1,7 +1,7 @@
 {
-  "kod": 53,
-  "wersja": "0.14.32",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-53.apk",
-  "rozmiar": 33871219,
-  "opis": "0.14.32: Forma - pierwszy ekran (#758)"
+  "kod": 54,
+  "wersja": "0.14.33",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-54.apk",
+  "rozmiar": 33885412,
+  "opis": "Pomiary do kokpitu w Laboratorium: wszystkie dane z Health Connect dla Claude. HybridCharge i wyniki prób czytają się same. Forma: napisy w wąskich kaflach bez łamania słów."
 }
