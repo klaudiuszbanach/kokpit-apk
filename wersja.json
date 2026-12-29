@@ -1,7 +1,7 @@
 {
-  "kod": 56,
-  "wersja": "0.14.35",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-56.apk",
-  "rozmiar": 33911324,
-  "opis": "Forma: spacery liczone sumą dnia, odrzucone treningi znikają z planu, HybridCharge i starsza historia pomiarów same trafiają do bazy."
+  "kod": 57,
+  "wersja": "0.14.36",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-57.apk",
+  "rozmiar": 33912304,
+  "opis": "Forma odejmuje pauzy od czasu marszu i zalicza dzienny cel spacerów od 90%. Przy celu 45 minut wystarczy 41 minut marszu."
 }
