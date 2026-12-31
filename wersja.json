@@ -1,7 +1,7 @@
 {
-  "kod": 60,
-  "wersja": "0.14.39",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-60.apk",
-  "rozmiar": 37715385,
-  "opis": "Dane z telefonu w bazie od razu po otwarciu aplikacji: jedzenie, sen, treningi i pomiary z ostatnich 7 dni, także usunięcia."
+  "kod": 61,
+  "wersja": "0.14.40",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-61.apk",
+  "rozmiar": 37718717,
+  "opis": "Karta zakupów z dniem bez pytania o rodzaj, „Kalendarz PRIV” we wrzutce, próba Outlooka na dwóch kalendarzach."
 }
