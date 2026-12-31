@@ -1,7 +1,7 @@
 {
-  "kod": 61,
-  "wersja": "0.14.40",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-61.apk",
-  "rozmiar": 37718717,
-  "opis": "Karta zakupów z dniem bez pytania o rodzaj, „Kalendarz PRIV” we wrzutce, próba Outlooka na dwóch kalendarzach."
+  "kod": 62,
+  "wersja": "0.14.41",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-62.apk",
+  "rozmiar": 37741053,
+  "opis": "Próba paragonów ze sklepów w Laboratorium: Biedronka i Kaufland (#1008). Zakres sprawdzenia zawężony: bez zmian wyglądu."
 }
