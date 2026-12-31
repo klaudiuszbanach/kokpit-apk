@@ -1,7 +1,7 @@
 {
-  "kod": 59,
-  "wersja": "0.14.38",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-59.apk",
-  "rozmiar": 37707845,
-  "opis": "Wydarzenie z wrzutki w Kalendarzu Google, zakupy z dniem, zaległe sprawy w „Zaplanuj jutro”, długość zostaje po „Moje”, próba Outlooka w Laboratorium."
+  "kod": 60,
+  "wersja": "0.14.39",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-60.apk",
+  "rozmiar": 37715385,
+  "opis": "Dane z telefonu w bazie od razu po otwarciu aplikacji: jedzenie, sen, treningi i pomiary z ostatnich 7 dni, także usunięcia."
 }
