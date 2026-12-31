@@ -1,7 +1,7 @@
 {
-  "kod": 63,
-  "wersja": "0.14.42",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-63.apk",
-  "rozmiar": 37750701,
-  "opis": "Próba Outlooka i poprawka próby paragonów: „Policz” w Biedronce zawsze odpowiada, wynik zapisuje się sam (#904, #1008). Zakres sprawdzenia zawężony: bez zmian wyglądu."
+  "kod": 64,
+  "wersja": "0.14.43",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-64.apk",
+  "rozmiar": 37752829,
+  "opis": "Próba paragonów z Biedronki: liczby pojawiają się od razu, a przy sprawdzaniu jednego paragonu ekran mówi, co się stało. Zakres sprawdzenia zawężony: bez zmian wyglądu."
 }
