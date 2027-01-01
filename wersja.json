@@ -1,7 +1,7 @@
 {
-  "kod": 67,
-  "wersja": "0.14.46",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-67.apk",
-  "rozmiar": 37778489,
-  "opis": "Laboratorium: Wyślij nazwy - nazwy produktów z paragonów, na próbę (#1008) Zakres sprawdzenia zawężony: bez zmian wyglądu."
+  "kod": 68,
+  "wersja": "0.14.47",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-68.apk",
+  "rozmiar": 37784205,
+  "opis": "Próba czytania paragonów w tle: raz dziennie sprawdza, czy sklepy dają się czytać bez logowania. Zakres sprawdzenia zawężony: bez zmian wyglądu."
 }
