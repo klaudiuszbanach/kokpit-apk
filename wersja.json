@@ -1,7 +1,11 @@
 {
-  "kod": 69,
-  "wersja": "0.14.48",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-69.apk",
-  "rozmiar": 37798069,
-  "opis": "Zakupy: podpowiedzi z paragonów Biedronki i Kauflandu (do 3 wierszy nad listą)"
+  "kod": 70,
+  "wersja": "0.14.49",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-70.apk",
+  "rozmiar": 37801417,
+  "opis": "Pisarze bez starych wpisów: widać zadanie, które nie wystartowało Zakres sprawdzenia zawężony: bez zmian wyglądu.",
+  "uzasadnienia": [
+    "telefon/src/DzisEkran.tsx: Zmienione tylko przekazanie listy i pola starty do oceny pisarzy, bez zmian układu i stylu.",
+    "telefon/src/PlanEkran.tsx: Zmienione tylko przekazanie listy i pola starty do oceny pisarzy, bez zmian układu i stylu."
+  ]
 }
