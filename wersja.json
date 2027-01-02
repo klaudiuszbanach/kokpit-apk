@@ -1,11 +1,7 @@
 {
-  "kod": 70,
-  "wersja": "0.14.49",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-70.apk",
-  "rozmiar": 37801417,
-  "opis": "Pisarze bez starych wpisów: widać zadanie, które nie wystartowało Zakres sprawdzenia zawężony: bez zmian wyglądu.",
-  "uzasadnienia": [
-    "telefon/src/DzisEkran.tsx: Zmienione tylko przekazanie listy i pola starty do oceny pisarzy, bez zmian układu i stylu.",
-    "telefon/src/PlanEkran.tsx: Zmienione tylko przekazanie listy i pola starty do oceny pisarzy, bez zmian układu i stylu."
-  ]
+  "kod": 71,
+  "wersja": "0.14.50",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-71.apk",
+  "rozmiar": 36743180,
+  "opis": "Forma: nowy timer na worku (osiem treningów po polsku) i zwijane guziki ruchu po „Zostaje”."
 }
