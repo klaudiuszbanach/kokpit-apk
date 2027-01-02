@@ -1,7 +1,7 @@
 {
-  "kod": 68,
-  "wersja": "0.14.47",
-  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-68.apk",
-  "rozmiar": 37784205,
-  "opis": "Próba czytania paragonów w tle: raz dziennie sprawdza, czy sklepy dają się czytać bez logowania. Zakres sprawdzenia zawężony: bez zmian wyglądu."
+  "kod": 69,
+  "wersja": "0.14.48",
+  "url": "https://raw.githubusercontent.com/klaudiuszbanach/kokpit-apk/main/kokpit-69.apk",
+  "rozmiar": 37798069,
+  "opis": "Zakupy: podpowiedzi z paragonów Biedronki i Kauflandu (do 3 wierszy nad listą)"
 }
